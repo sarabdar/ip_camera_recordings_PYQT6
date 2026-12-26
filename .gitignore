@@ -1,0 +1,7 @@
+__pycache__
+config/__pycache__
+core/__pycache__
+recordings/*
+ui/__pycache__
+venv
+.env
